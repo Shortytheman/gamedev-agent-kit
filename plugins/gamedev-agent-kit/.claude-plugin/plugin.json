@@ -1,0 +1,15 @@
+{
+  "name": "gamedev-agent-kit",
+  "version": "0.1.0",
+  "description": "Claude Code skills, a reviewer agent and an auto-check hook that make Claude write clean, typed, working GDScript and scenes for Godot 4. (Lite edition)",
+  "author": {
+    "name": "Niklas Faurholt Jørgensen"
+  },
+  "license": "MIT",
+  "keywords": [
+    "godot",
+    "gdscript",
+    "gamedev",
+    "godot4"
+  ]
+}
